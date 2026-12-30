@@ -2,11 +2,13 @@
 
 ### Under Review
 
-* J.-H. Kim, A. Alacaoglu, ["Improving the Last-Iterate Guarantees of Anytime Algorithms for Stochastic Monotone Variational Inequalities"](https://arxiv.org/abs/2609.15257), arXiv: 2609.15257, 2026
+* K. K. T. Vaidyan, A. Alacaoglu, M. P. Friedlander,  ["Last-Iterate Convergence of Stochastic Gradient Methods for Unbounded Problems"](https://arxiv.org/abs/2611.07334), arXiv: 2611.07334, 2026
 
 * A. Alacaoglu, ["How to Make the Gradient Mapping Small for Constrained Stochastic Min-Max Problems and Beyond"](https://arxiv.org/abs/2609.08380), arXiv: 2609.08380, 2026
 
 ### Conference and Journal Publications
+
+* J.-H. Kim, A. Alacaoglu, ["Improving the Last-Iterate Guarantees of Anytime Algorithms for Stochastic Monotone Variational Inequalities"](https://arxiv.org/abs/2609.15257), *International Conference on Learning Representations (ICLR)*, 2027
 
 * A. Alacaoglu, Y. Malitsky, S. J. Wright, ["Towards Weaker Variance Assumptions for Stochastic Optimization"](https://arxiv.org/abs/2504.09951), SIAM Journal on Mathematics of Data Science, to appear, 2026+
 
