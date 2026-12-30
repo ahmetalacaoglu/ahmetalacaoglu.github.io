@@ -10,9 +10,9 @@
 
 * J.-H. Kim, A. Alacaoglu, ["Improving the Last-Iterate Guarantees of Anytime Algorithms for Stochastic Monotone Variational Inequalities"](https://arxiv.org/abs/2609.15257), *International Conference on Learning Representations (ICLR)*, 2027
 
-* A. Alacaoglu, Y. Malitsky, S. J. Wright, ["Towards Weaker Variance Assumptions for Stochastic Optimization"](https://arxiv.org/abs/2504.09951), SIAM Journal on Mathematics of Data Science, to appear, 2026+
+* A. Alacaoglu, Y. Malitsky, S. J. Wright, ["Towards Weaker Variance Assumptions for Stochastic Optimization"](https://arxiv.org/abs/2504.09951), *SIAM Journal on Mathematics of Data Science*, to appear, 2026+
 
-* Y. Lin, Y. Kuang, A. Alacaoglu, M. P. Friedlander, ["Randomized Local Coordination for Decentralized Optimization"](https://arxiv.org/abs/2509.14488), Journal of Machine Learning Research, to appear, 2026+
+* Y. Lin, Y. Kuang, A. Alacaoglu, M. P. Friedlander, ["Randomized Local Coordination for Decentralized Optimization"](https://arxiv.org/abs/2509.14488), *Journal of Machine Learning Research*, to appear, 2026+
 
 * K. K. T. Vaidyan, M. P. Friedlander, A. Alacaoglu,  ["Convergence Rate of the Last Iterate of Stochastic Proximal Algorithms"](https://arxiv.org/abs/2602.05489), *International Conference on Machine Learning (ICML)*, 2026
 
